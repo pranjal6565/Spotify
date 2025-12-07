@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Sotify - Web player</title>
+  <link rel="shortcut icon" href="images/Spotify-Logo-PNG-Pic-180x180.png" type="image/x-icon">
+  <link rel="stylesheet" href="css/bootstrap.css">
+  <script src="js/bootstrap.bundle.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body style="background-color: black;">
+  <div class="container-fluid">
+    <!-- nav start -->
+    <div class="row py-2" style="background-image: linear-gradient( 45deg,black,green);">
+      <div class="col-sm-3">
+        <img src="images/Spotify-Logo-PNG-Pic-180x180.png" alt="" style="height:50px; margin-top:6px; margin-left:15px ;">
+      </div>
+      <div class="col-sm-1">
+        <div style="margin-left: 75px; margin-top: 15px;">
+        <i class="fa-solid fa-house fs-2 text-light"></i>
+        </div>
+      </div>
+      <div class="col-sm-4">
+        <div>
+        <input type="text" class="form-control mt-2 py-3 rounded rounded-5 bg-dark" placeholder="search song" style="color:aliceblue"/>
+        </div>
+        <div></div>
+      </div>
+      <div class="col-sm-4">
+     <div>
+      <button class="btn text-light fs-5 mt-3 border-0" style="margin-left: 250px;">Sign up</button>
+     
+      <button class="btn btn-light fs-5 rounded rounded-5  mt-1 py-3 ms-4" style="width: 100px; ">Login</button>
+     </div>   
+    
+      </div>
+    </div>
+    <!-- nav end -->
+     <!-- body  start-->
+      <div class="row">
+        <div class="col-sm-3">
+          <div class="card bg-dark text-light h-100">
+            <div class="card-body">
+              <div class="row fs-5 mt-4">
+                <div class="col-sm-1">
+                  <i class="fa-regular fa-bookmark"></i>
+                </div>
+                <div class="col-sm-10">
+                  Your Library
+                </div>
+                <div class="col-sm-1">
+                  <i class="fa-solid fa-plus"></i>
+                </div>
+              </div>
+              <div class="card mt-5 bg-dark text-light border-0 shadow">
+                <div class="card-body">
+                  <p>Create Your first Playlist <br>
+                  <small>it's easy we'll help you</small></p> 
+                  <button
+                   class="btn btn-light text-dark rounded-5 mt-3">
+                    Create Playlist
+                  </button>
+                </div>
+              </div>
+              <div class="card mt-5 bg-dark text-light border-0 shadow">
+                <div class="card-body">
+                  <p>Let's find some podcasts to fallow <br>
+                  <small>We'll keep you update on new episodes</small></p> 
+                  <button
+                   class="btn btn-light text-dark rounded-5 mt-3">
+                  Browse podcasts
+                  </button>
+                </div>
+              </div>
+              <p  class="mt-5" style="font-size: 9px;">Legal &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Safty & Privacy Center  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Privacy Policy  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Cookies  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <br> <br> About Ads  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Accessibility <br> <br> Cookies</p>
+              <button class="btn btn-dark border border-1  ms-3 px-4 rounded-5 py-2 text-light my-5"><i class="fa-solid fa-globe"></i> English</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-9">
+          <div class="card bg-dark text-light">
+            <div class="card-body">
+              <h3 class="mt-5">Popular Artist</h3>
+              <!-- ---- -->
+              <div class="row">
+                <div class="col-sm-2 mt-4">
+                  <div class="card bg-dark text-light border-0 artist" >
+                    <img src="images/a.jpg" class="card-img-top" alt="..." style="border-radius: 100px;">
+                    <div class="card-body">
+                      <p class="card-text">Atif Aslam <br>
+                      <small>Artist</small></p>
+                    </div>
+                  </div>
+                </div>
+                <!-- ---- -->
+                <div class="col-sm-2 mt-4">
+                  <div class="card bg-dark text-light border-0" >
+                    <img src="images/b.jpg" class="card-img-top" alt="..." style="border-radius: 100px;">
+                    <div class="card-body">
+                      <p class="card-text">Pritam<br>
+                      <small>Artist</small></p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-sm-2 mt-4">
+                  <div class="card bg-dark text-light border-0" >
+                    <img src="images/c.jpg" class="card-img-top" alt="..." style="border-radius: 100px;">
+                    <div class="card-body">
+                      <p class="card-text">vishal Mishra <br>
+                      <small>Artist</small></p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-sm-2 mt-4">
+                  <div class="card bg-dark text-light border-0" >
+                    <img src="images/d.jpg" class="card-img-top" alt="..." style="border-radius: 100px;">
+                    <div class="card-body">
+                      <p class="card-text">Anirudh Ravichander <br>
+                      <small>Artist</small></p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-sm-2 mt-4">
+                  <div class="card bg-dark text-light border-0" >
+                    <img src="images/e.jpg" class="card-img-top" alt="..." style="border-radius: 100px;">
+                    <div class="card-body">
+                      <p class="card-text">Arjit Singh<br>
+                      <small>Artist</small></p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-sm-2 mt-4">
+                  <div class="card bg-dark text-light border-0" >
+                    <img src="images/f.jpg" class="card-img-top" alt="..." style="border-radius: 100px;">
+                    <div class="card-body">
+                      <p class="card-text">A.R.Rahman <br>
+                      <small>Artist</small></p>
+                    </div>
+                  </div>
+                </div>
+                
+              </div>
+              <!-- ---- -->
+              <h3 class="mt-4 ">Popular Album</h3>
+               <div class="row mt-4">
+                <div class="col-sm-2">
+                  <div class="card bg-dark text-light border-0">
+                    <img src="images/1.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                      <p class="card-text">Aashiqui 2 <br>
+                        <small>Mithoon,Ankit Tiwari,Jeet Gannuli</small>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-sm-2">
+                  <div class="card bg-dark text-light border-0">
+                    <img src="images/2.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                      <p class="card-text">Ye Jawaani Hai diwaani <br>
+                      <small>Pritam</small></p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-sm-2">
+                  <div class="card bg-dark text-light border-0">
+                    <img src="images/3.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                      <p class="card-text">ANIMAL <br>
+                      <small>Manan Bhardwaj,vishal, Mishra Jain</small></p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-sm-2">
+                  <div class="card bg-dark text-light border-0">
+                    <img src="images/4.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                      <p class="card-text"> Making Nemories <br>
+                     <small>karan Aujla</small></p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-sm-2">
+                  <div class="card bg-dark text-light border-0">
+                    <img src="images/5.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                      <p class="card-text">Still Rollin <br>
+                      <small>Shubh</small></p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-sm-2">
+                  <div class="card bg-dark text-light border-0">
+                    <img src="images/6.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                      <p class="card-text">Moosetape <br>
+                      sidhu Moose Wala</p>
+                    </div>
+                  </div>
+                </div>
+               </div>
+               <!-- ---- -->
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- body end -->
+  </div>
+</body>
+</html>
